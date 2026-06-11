@@ -1,0 +1,30 @@
+{
+  "anecdotes": [
+    {
+      "content": "If it hurts, do it more often",
+      "id": "1",
+      "votes": 1
+    },
+    {
+      "content": "Adding manpower to a late software project makes it later!",
+      "id": "2",
+      "votes": 0
+    },
+    {
+      "content": "The first 90 percent of the code accounts for 90 percent of the development time...",
+      "id": "3",
+      "votes": 0
+    },
+    {
+      "content": "Emotional intelligence is essential for growth",
+      "votes": 3,
+      "id": "wY6SRAon9Yg"
+    },
+    {
+      "content": "Alway believe in yourself",
+      "votes": 0,
+      "id": "aQvWlm9eu5o"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
